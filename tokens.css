@@ -1,0 +1,14 @@
+/* Палитра и шрифты. Сайт намеренно только в светлой теме. */
+:root{
+ color-scheme:light;
+ --paper:#fbf8f4; --milk:#f5efe7; --white:#fffdfb; --mist:#eeece9; --sand:#eadfd1;
+ --ink:#171412; --soft:#655c54; --line:#e6ddd2;
+ --gold:#b8935a; --gold-deep:#7e6032; --champagne:#e9d8b4;
+ --ok:#3f6b4a; --bad:#9b3b30;
+ --shadow:0 1px 2px rgba(60,42,24,.04),0 10px 30px -14px rgba(60,42,24,.16);
+ --shadow-up:0 2px 4px rgba(60,42,24,.05),0 24px 46px -18px rgba(60,42,24,.28);
+ --r:18px; --r-sm:10px; --side:272px;
+ --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+ --sans:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+ --ease:cubic-bezier(.22,.8,.24,1);
+}

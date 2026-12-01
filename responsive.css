@@ -1,0 +1,44 @@
+@media (max-width:1250px){
+ .grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .today{display:none}
+ .topbar>.btn{margin-left:auto}
+ .contact-grid{grid-template-columns:1fr 1fr}
+ .contact-grid>div:first-child{grid-column:1/-1}
+}
+/* планшет и телефон: меню становится выдвижной панелью */
+@media (max-width:1024px){
+ .sidebar{width:min(320px,86vw);transform:translateX(-102%);visibility:hidden;transition:transform .4s var(--ease),visibility .4s;padding-top:calc(14px + env(safe-area-inset-top,0px));padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}
+ .menu-open .sidebar{transform:none;visibility:visible;box-shadow:var(--shadow-up)}
+ .menu-open .scrim{opacity:1;visibility:visible}
+ .icon-btn.side-close{display:grid;position:absolute;top:calc(20px + env(safe-area-inset-top,0px));right:20px;color:#e8d6c6}
+ .icon-btn.side-close:hover{background:#2b2521}
+ .shell{margin-left:0}
+ .icon-btn.burger{display:inline-grid}
+ .top-brand{display:block;font:600 1.35rem var(--serif);letter-spacing:.2em}
+ .hero,.pdp,.profile-grid,.split,.reviews-layout{grid-template-columns:minmax(0,1fr)}
+ .review-form{position:static}
+}
+@media (max-width:760px){
+ .topbar{flex-wrap:wrap;gap:8px 12px}
+ .search{order:5;flex-basis:100%;max-width:none}
+ .topbar>.btn{font-size:0;padding:8px 14px}
+ .topbar>.btn::after{content:"Связаться";font-size:.8rem}
+ .topbar{position:static}
+ .grid.two,.grid.three,.banner,.footer-top,.profile-hero,.novelty,.contact-grid{grid-template-columns:minmax(0,1fr)}
+ .footer.compact .footer-top{grid-template-columns:minmax(0,240px)}
+ .footer-logo{max-width:260px;width:100%;justify-self:center}
+ .podium{grid-template-columns:1fr}
+ .podium li{order:initial!important}
+ .podium .p1 .card{padding-block:28px}
+ .toolbar .field.inline,.field.grow{flex:1 1 100%}
+ .score{width:150px;height:150px;justify-self:center}
+ .score b{font-size:3rem}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .stats>:last-child:nth-child(odd){grid-column:1/-1}
+ .tasks .task{flex-wrap:wrap}
+ .pyramid li,.pyramid li:nth-child(2){width:100%}
+ main{padding-top:18px}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
